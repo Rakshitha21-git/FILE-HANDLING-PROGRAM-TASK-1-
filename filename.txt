@@ -1,0 +1,11 @@
+==============================
+        DAILY JOURNAL          
+==============================
+
+Today I learned about file handling in C.
+It allows creating, reading, writing and appending data to files.
+
+Notes:
+- Practice more coding problems.
+- Revise pointers and structures.
+- Plan tomorrow's study schedule.
