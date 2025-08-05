@@ -31,5 +31,5 @@ Applications
 5. Configuration Files: Saving user preferences or software settings.
 6. Backup and Storage: Keeping permanent data that can be retrieved later.
 
-OUTPUT 
+
 <img width="664" height="490" alt="Image" src="https://github.com/user-attachments/assets/a8150888-8f73-47d5-b0df-a81c1b9a0491" />
